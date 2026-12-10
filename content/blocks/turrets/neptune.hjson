@@ -103,7 +103,7 @@ ammoTypes: {
     hitSize: 8
     lifetime: 96
     largeHit: true
-    absorbable: falsr
+    absorbable: false
     colors: [31313166,313131,ffffff]
     layer: 111
     puddles: 6
