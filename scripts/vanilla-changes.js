@@ -475,17 +475,20 @@ function numberedWaves(sector,enemyBase,airOnly,navalWaves) {
 let basegen = new BaseGenerator()
 Planets.serpulo.generator = extend(SerpuloPlanetGenerator, {
   basegen: basegen,
+  sectorsAllowFoundation: [],
+  sectorsAllowShard: [],
   allowLanding(sector) {
     let contains = false
+    let size = this.sectorsAllowShard.includes(sector.id) ? 0 /*if a mod adds a 2x2 serp core odds are it sucks*/ : (this.sectorsAllowFoundation.includes(sector.id) ? 4 : 5)
     for (let i=0;i<sector.near().size;i++) {
       let sectorCheck = sector.near().get(i)
-      if (sectorCheck.hasBase() && sectorCheck.info.bestCoreType.size >= 5) {
+      if (sectorCheck.hasBase() && sectorCheck.info.bestCoreType.size >= size) {
         contains = true
         break
       }
       if (sectorCheck.hasBase() && sectorCheck.isBeingPlayed() && !contains) {
         for (let j=0;j<Vars.state.rules.defaultTeam.cores().size;j++) {
-          if (Vars.state.rules.defaultTeam.cores().get(j).block.size >= 5) {
+          if (Vars.state.rules.defaultTeam.cores().get(j).block.size >= size) {
             contains = true
             break
           }
@@ -506,9 +509,14 @@ Planets.serpulo.generator = extend(SerpuloPlanetGenerator, {
       }
     }
     if ((hovered.preset == null || !hovered.preset.requireUnlock) && contains) {
-      let pissoff = [162,218,222].includes(hovered.id)
-      let spoil = Blocks.coreNucleus.unlocked() || (Blocks.coreFoundation.unlocked() && Items.thorium.unlocked())
-      out.append("[scarlet]X[] ").append(spoil ? Blocks.coreNucleus.emoji() : "[lightgray]?[] ").append(spoil ? (pissoff?Core.bundle.get("sector.md3-nucleusrequiredPissOffB"):Core.bundle.get("sector.md3-nucleusrequiredB")) : (pissoff?Core.bundle.get("sector.md3-nucleusrequiredPissOffA"):Core.bundle.get("sector.md3-nucleusrequiredA")))
+      let allowfoundation = this.sectorsAllowFoundation.includes(hovered.id)
+      let spoil = allowfoundation ? Blocks.coreFoundation.unlocked() || Items.silicon.unlocked()
+      : Blocks.coreNucleus.unlocked() || (Blocks.coreFoundation.unlocked() && Items.thorium.unlocked())
+      out.append("[scarlet]X[] ").append(
+        spoil ? (allowfoundation ? Blocks.coreFoundation.emoji() : Blocks.coreNucleus.emoji()) : "[lightgray]?[] "
+      ).append(
+        spoil ? (allowfoundation ? Core.bundle.get("sector.md3-numsectorlockC") : Core.bundle.get("sector.md3-numsectorlockB")) : Core.bundle.get("sector.md3-numsectorlockA")
+      )
     } else {
       this.super$getLockedText(hovered, out)
     }
