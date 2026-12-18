@@ -29,6 +29,7 @@ weapons: [
   shootSound: minigun-hit
   chargeSound: chargeCorvus
   # please replace these with custom chaingun sounds later
+  layerOffset: 0.01
   shoot: {
     firstShotDelay: 100
     shotDelay: 5
