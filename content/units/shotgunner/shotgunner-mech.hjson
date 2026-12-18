@@ -58,10 +58,4 @@ weapons: [{
 }]
 research: {
   parent: dagger
-  objectives: [
-    {
-      type: SectorComplete
-      preset: reentry
-    },
-  ]
 }
