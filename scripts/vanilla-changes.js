@@ -591,7 +591,6 @@ let vanillaSectorRemap = {
   craters: 241,
   crateredBattleground: 241, // why was this necessary AT ALL
   ruinousShores: 213,
-  seaPort: 47, // kept for backwards compat, todo: remove when next build is out
   perilousHarbor: 47,
   facility32m: 175,
   windsweptIslands: 242,
@@ -753,11 +752,7 @@ Events.on(ClientLoadEvent, e => {
   try {
     TechTree.all.find(t => t.content == SectorPresets.crateredBattleground).objectives.add(new Objectives.Research(Blocks.hail)) // pointless changes my beloved
   } catch(e) {
-    try {
-      TechTree.all.find(t => t.content == SectorPresets.craters).objectives.add(new Objectives.Research(Blocks.hail))
-    } catch(e) {
-        print("anuke renamed the craters again, let CD know immediately")
-    }
+    print("anuke renamed the craters again, let CD know immediately")
   }
   // restrict early titanium
   /*let stainORwind = extend(Objectives.Objective,{
@@ -793,10 +788,12 @@ Events.on(ClientLoadEvent, e => {
   TechTree.all.find(t => t.content == SectorPresets.impact0078).objectives.add(new Objectives.SectorComplete(Vars.content.getByName(ContentType.sector, "md3-mycelium-lake")))
   // PLT sector requirements
   TechTree.all.find(t => t.content == SectorPresets.planetaryTerminal).objectives.add(new Objectives.SectorComplete(Vars.content.getByName(ContentType.sector, "md3-scourged-rivers")))
+  // fuck you no mono pre-fungal
+  TechTree.all.find(t => t.content == Blocks.airFactory).objectives.add(new Objectives.SectorComplete(SectorPresets.fungalPass))
   
   // UTILITIES
-  MapResizeDialog.minSize = 1 // maps outside of the 50x50 - 600x600 range are unsupported by anuke!!!
-  MapResizeDialog.maxSize = 1000
+  MapResizeDialog.minSize = 1 // maps outside of the 50x50 - 1000x1000 range are unsupported by anuke!!!
+  MapResizeDialog.maxSize = Math.max(MapResizeDialog.maxSize,1000) // brother this is the VANILLA LIMIT NOW  H O W
   Vars.maxSchematicSize = 100 // we're making entire popular mods unnecessary with this one
 })
 
