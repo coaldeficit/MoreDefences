@@ -10,7 +10,7 @@ consumes: {
   liquids: [
     {
       liquid: cryofluid
-      amount: 0.2
+      amount: 0.4
     }
   ]
 }
