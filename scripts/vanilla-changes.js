@@ -105,6 +105,23 @@ Events.on(ClientLoadEvent, e => {
   UnitTypes.quasar.mineTier = 2
   UnitTypes.poly.mineSpeed = 2
   UnitTypes.mega.mineSpeed = 1.5
+  
+  // BUILD SPEED NERF
+  UnitTypes.nova.buildSpeed = 0.12
+  UnitTypes.pulsar.buildSpeed = 0.12
+  UnitTypes.quasar.buildSpeed = 0.12
+  UnitTypes.vela.buildSpeed = 0.25
+  
+  UnitTypes.poly.buildSpeed = 0.08
+  UnitTypes.mega.buildSpeed = 0.09
+  UnitTypes.quad.buildSpeed = 0.25
+  UnitTypes.oct.buildSpeed = 1
+  
+  UnitTypes.retusa.buildSpeed = 0.14
+  UnitTypes.oxynoe.buildSpeed = 0.14
+  UnitTypes.cyerce.buildSpeed = 0.14
+  UnitTypes.aegires.buildSpeed = 0.3
+  UnitTypes.navanax.buildSpeed = 1.2
 })
 
 // UNIT BLOCK HEALING REBALANCE

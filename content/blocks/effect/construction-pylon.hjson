@@ -1,0 +1,29 @@
+type: BuildTurret
+name: Construction Pylon
+description: Assists in nearby construction and rebuilds nearby broken buildings.
+health: 160
+size: 2
+range: 144
+buildSpeed: 0.5
+consumes: {
+  power: 2
+  liquids: [
+    {
+      liquid: cryofluid
+      amount: 0.2
+    }
+  ]
+}
+hasLiquids: true
+requirements: [
+  copper/150
+  lead/90
+  metaglass/30
+  silicon/40
+  titanium/60
+]
+category: effect
+research: {
+  parent: mend-projector
+  planet: serpulo
+}
