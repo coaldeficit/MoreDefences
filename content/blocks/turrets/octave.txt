@@ -15,6 +15,7 @@ inaccuracy: 5
 rotateSpeed: 2
 shootCone: 15
 shootSound: shootCyclone
+squareSprite: false
 shoot: {
   type: ShootMulti
   source: {

@@ -10,6 +10,7 @@ predictTarget: false
 maxAmmo: 72
 ammoPerShot: 6
 shootCone: 0.2
+squareSprite: false
 drawer: {
   type: DrawTurret
   basePrefix: md3-fieros-

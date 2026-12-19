@@ -7,6 +7,7 @@ range: 182
 inaccuracy: 2
 rotateSpeed: 10
 shootSound: shootScatter
+squareSprite: false
 shoot: {
   type: ShootMulti
   source: {

@@ -7,6 +7,7 @@ range: 121
 inaccuracy: 3
 rotateSpeed: 7
 shootSound: shootCyclone
+squareSprite: false
 shoot: {
   type: ShootSpread
   shots: 3
