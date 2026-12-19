@@ -196,6 +196,28 @@ let brominatedEffect = extend(StatusEffect, "brominated-status", {
     outline: false
 });
 
+let rustingEffect = extend(StatusEffect, "rusting-status", {
+    isHidden(){
+      return false
+    },
+    healthMultiplier: 0.9,
+    reloadMultiplier: 0.9,
+    intervalDamage: 12,
+    intervalDamageTime: 40,
+    localizedName: 'Rusting',
+    effect: vfx.rustingstatus,
+    color: Color.valueOf("#de7e6f")
+});
+StatusEffects.burning.affinity(rustingEffect, ((unit, result, time) => {
+  unit.damage(12)
+  Fx.burning.at(unit.x + Mathf.range(unit.bounds() / 2), unit.y + Mathf.range(unit.bounds() / 2))
+  result.set(rustingEffect, Math.min(Math.max(time,result.time), 100))
+}));
+rustingEffect.affinity(StatusEffects.wet, ((unit, result, time) => {
+  unit.damage(16)
+  result.set(StatusEffects.wet, Math.min(time + result.time, 100))
+}));
+
 module.exports = {
     //liquidHydrogenEffect: liquidHydrogenEffect,
     //radiationEffect: radiationEffect,
@@ -203,4 +225,5 @@ module.exports = {
     //blazedEffect: blazedEffect,
     delayedEffect: delayedEffect,
     brominatedEffect: brominatedEffect,
+    rustingEffect: rustingEffect,
 };

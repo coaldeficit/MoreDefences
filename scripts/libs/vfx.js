@@ -373,6 +373,11 @@ const burgessiaFlame = new Effect(48, e => {
     Fill.circle(e.x + x, e.y + y, e.fout() * 1.5 + 0.65);
   });
 });
+const rustingstatus = new Effect(60, e => {
+  Draw.z(111)
+  Draw.color(Color.valueOf("#de7e6f"))
+  Fill.tri(e.x+Math.cos(e.id)*e.fout()*3,e.y+Math.sin(e.id)*e.fout()*3,e.x+Math.cos(e.id+(2*Math.PI/3))*e.fout()*3,e.y+Math.sin(e.id+(2*Math.PI/3))*e.fout()*3,e.x+Math.cos(e.id+(4*Math.PI/3))*e.fout()*3,e.y+Math.sin(e.id+(4*Math.PI/3))*e.fout()*3)
+});
 
 module.exports = {
     lh2status: lh2status,
@@ -414,4 +419,5 @@ module.exports = {
     redExplosion: redExplosion,
     burgessiaBlast: burgessiaBlast,
     burgessiaFlame: burgessiaFlame,
+    rustingstatus: rustingstatus,
 };

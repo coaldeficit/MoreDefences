@@ -77,6 +77,30 @@ let sporeScorch = extend(BulletType, {
 Blocks.scorch.ammoTypes.put(
   Items.sporePod, sporeScorch
 );
+Events.on(ClientLoadEvent, e => {
+  let pyricWave = extend(LiquidBulletType, Vars.content.getByName(ContentType.liquid, "md3-pyric-acid"), {
+    damage: 3,
+    layer: Layer.bullet - 2
+  })
+  Blocks.wave.ammoTypes.put(
+    Vars.content.getByName(ContentType.liquid, "md3-pyric-acid"), pyricWave
+  );
+  let pyricTsunami = extend(LiquidBulletType, Vars.content.getByName(ContentType.liquid, "md3-pyric-acid"), {
+    lifetime: 49,
+    speed: 4,
+    knockback: 1.3,
+    puddleSize: 8,
+    orbSize: 4,
+    damage: 4,
+    drag: 0.001,
+    ammoMultiplier: 0.4,
+    statusDuration: 60 * 4,
+    layer: Layer.bullet - 2
+  })
+  Blocks.tsunami.ammoTypes.put(
+    Vars.content.getByName(ContentType.liquid, "md3-pyric-acid"), pyricTsunami
+  );
+})
 
 Events.on(ClientLoadEvent, e => {
   // ITS STRICTLY PERSONAL

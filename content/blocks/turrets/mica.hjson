@@ -144,7 +144,39 @@ ammoTypes: {
       layer: 98
       status: tarred
     }
-  }
+  },
+  pyric-acid: {
+    type: BasicBulletType
+    speed: 2.1
+    damage: 16
+    lifetime: 68
+    pierce: true
+    pierceCap: 6
+    knockback: 0.7
+    ammoMultiplier: 0.05
+    displayAmmoMultiplier: false
+    width: 10.6
+    height: 10.6
+    shrinkX: 0
+    shrinkY: 0
+    frontColor: ffffff
+    hitColor: E0B28D
+    backColor: ffffff
+    layer: 111
+    sprite: md3-mica-grapeshot
+    intervalBullets: 2
+    bulletInterval: 5
+    intervalRandomSpread: 5
+    intervalSpread: 140
+    intervalBullet: {
+      type: LiquidBulletType
+      liquid: pyric-acid
+      damage: 3
+      drag: 0.01
+      status: rusting-status
+      layer: 98
+    }
+  },
 }
 requirements: [
   copper/35

@@ -1,0 +1,22 @@
+type: Liquid
+name: Pyric Acid
+description: An acid generated as a byproduct in some industrial processes.
+color: de7e6f
+flammability: 0
+explosiveness: 0
+heatCapacity: 0.2
+temperature: 0.5
+viscosity: 0.4
+coolant: false
+moveThroughBlocks: true
+effect: rusting-status
+research: {
+  parent: water
+  planet: serpulo
+  objectives: [
+    {
+      type: Produce
+      content: pyric-acid
+    }
+  ]
+}

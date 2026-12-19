@@ -111,6 +111,28 @@ ammoTypes: {
     puddleAmount: 24
     puddleLiquid: oil
   }
+  pyric-acid: {
+    type: LaserBulletType
+    pierce: true
+    status: rusting-status
+    damage: 120
+    armorMultiplier: 2
+    statusDuration: 1200
+    ammoMultiplier: 0.0119047619
+    width: 30
+    length: 320
+    knockback: 12
+    displayAmmoMultiplier: false
+    hitSize: 8
+    lifetime: 96
+    largeHit: true
+    absorbable: false
+    colors: [de7e6f66,de7e6f,ffffff]
+    puddles: 6
+    puddleRange: 12
+    puddleAmount: 24
+    puddleLiquid: pyric-acid
+  }
 }
 consumes: {
   power: 12

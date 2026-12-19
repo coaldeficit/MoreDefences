@@ -1,0 +1,43 @@
+type: GenericCrafter
+name: Pyratite Blender
+description: Mixes Coal, Sand, Lead and Oil into Pyratite, and produces Pyric Acid as a byproduct.
+health: 640
+craftTime: 80
+size: 3
+itemCapacity: 24
+liquidCapacity: 120
+hasItems: true
+hasLiquids: true
+hasPower: true
+drawer: {
+  type: DrawMulti
+  drawers: [DrawDefault, DrawFlame]
+}
+consumes: {
+  power: 2.5
+  liquid: {
+    liquid: oil
+    amount: 0.25
+  }
+  items: {
+    items: [
+      coal/4
+      lead/6
+      sand/6
+    ]
+  }
+}
+requirements: [
+  copper/250
+  silicon/80
+  metaglass/75
+  plastanium/30
+]
+outputItem: pyratite/6
+outputLiquids: [
+  pyric-acid/0.1
+]
+category: crafting
+research: {
+  parent: pyratite-mixer
+}
