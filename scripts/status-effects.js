@@ -213,9 +213,15 @@ StatusEffects.burning.affinity(rustingEffect, ((unit, result, time) => {
   Fx.burning.at(unit.x + Mathf.range(unit.bounds() / 2), unit.y + Mathf.range(unit.bounds() / 2))
   result.set(rustingEffect, Math.min(Math.max(time,result.time), 100))
 }));
+rustingEffect.affinity(StatusEffects.burning, ((unit, result, time) => {
+  result.set(StatusEffects.burning, Math.min(Math.max(time,result.time), 100))
+}));
 rustingEffect.affinity(StatusEffects.wet, ((unit, result, time) => {
   unit.damage(16)
   result.set(StatusEffects.wet, Math.min(time + result.time, 100))
+}));
+StatusEffects.wet.affinity(rustingEffect, ((unit, result, time) => {
+  result.set(rustingEffect, Math.min(time + result.time, 100))
 }));
 
 module.exports = {
