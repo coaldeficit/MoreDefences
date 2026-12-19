@@ -48,6 +48,9 @@ let abandonedMetalWall = extend(StaticWall, "abandoned-metal-wall", {});
 let abandonedMetalVent = extend(StaticWall, "abandoned-metal-vent", {});
 let damagedAbandonedMetalVent = extend(StaticWall, "damaged-abandoned-metal-vent", {});
 let metalPlate = extend(Floor, "metal-plate", {});
+let barredFloor = extend(Floor, "barred-floor", {});
+let stripedFloor = extend(Floor, "striped-floor", {});
+let poleFloor = extend(Floor, "pole-floor", {});
 
 let pessegiteBoulder = extend(Prop, "pessegite-boulder", {});
 let pessegite = extend(Floor, "pessegite", {});
@@ -191,6 +194,9 @@ module.exports = {
   abandonedMetalVent: abandonedMetalVent,
   damagedAbandonedMetalVent: damagedAbandonedMetalVent,
   metalPlate: metalPlate,
+  barredFloor: barredFloor,
+  stripedFloor: stripedFloor,
+  poleFloor: poleFloor,
   
   pessegiteBoulder: pessegiteBoulder,
   pessegite: pessegite,
