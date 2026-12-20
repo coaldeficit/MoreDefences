@@ -1,0 +1,64 @@
+type: GenericCrafter
+name: Coal Multifuge
+description: Uses Pyratite to transform Oil into Coal, and produces Pyric Acid as a byproduct.
+health: 640
+craftTime: 80
+size: 3
+itemCapacity: 36
+liquidCapacity: 120
+hasItems: true
+hasLiquids: true
+hasPower: true
+outputsLiquid: true
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawRegion
+      suffix: -bottom
+    },
+    {
+      type: DrawLiquidTile
+      drawLiquid: oil
+    },
+    {
+      type: DrawLiquidTile
+      drawLiquid: pyric-acid
+    },
+    {
+      type: DrawRegion
+      suffix: -spinner
+      rotateSpeed: 3
+    },
+    {
+      type: DrawDefault
+    }
+  ]
+}
+consumes: {
+  power: 2.61666667
+  liquid: {
+    liquid: oil
+    amount: 0.3
+  }
+  items: {
+    items: [
+      pyratite/1
+    ]
+  }
+}
+requirements: [
+  lead/220
+  graphite/75
+  silicon/85
+  metaglass/80
+  plastanium/70
+]
+outputItem: coal/12
+outputLiquids: [
+  pyric-acid/0.2
+]
+category: crafting
+research: {
+  parent: coal-centrifuge
+}

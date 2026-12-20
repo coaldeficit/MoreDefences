@@ -9,6 +9,7 @@ liquidCapacity: 120
 hasItems: true
 hasLiquids: true
 hasPower: true
+outputsLiquid: true
 drawer: {
   type: DrawMulti
   drawers: [DrawDefault, DrawFlame]
