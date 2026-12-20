@@ -1,0 +1,107 @@
+name: Conquest
+description: Fires an overwhelming bullet storm at enemies with a long cooldown.
+hitSize: 49
+flying: false
+speed: 0.3
+rotateSpeed: 1.5
+health: 60000
+armor: 52
+drownTimeMultiplier: 2
+stepSound: mechStepHeavy
+stepSoundPitch: 0.7
+stepSoundVolume: 0.52
+mechFrontSway: 2.2
+mechSideSway: 0.8
+mechStepParticles: true
+stepShake: 0.86
+weapons: [{
+  name: conquest-topgun
+  top: true
+  rotate: true
+  x: 21.25
+  y: 8
+  inaccuracy: 0
+  reload: 9
+  shootSound: shootReign
+  ejectEffect: casing4
+  recoil: 5
+  shake: 2
+  rotationLimit: 70
+  rotateSpeed: 1.7
+  shootCone: 22
+  shootY: 11
+  bullet: {	
+    damage: 60
+    speed: 13
+    pierce: true
+    pierceCap: 10
+    width: 14
+    height: 33
+    lifetime: 15
+    shootEffect: shootBig
+    fragVelocityMin: 0.4
+    hitEffect: blastExplosion
+    splashDamage: 18
+    splashDamageRadius: 13
+    fragBullets: 3
+    fragLifeMin: 0
+    fragRandomSpread: 30
+    despawnSound: explosion
+    fragBullet: {
+      damage: 10
+      speed: 9
+      width: 10
+      height: 10
+      pierce: true
+      pierceBuilding: true
+      pierceCap: 3
+      lifetime: 20
+      hitEffect: flakExplosion
+      splashDamage: 12
+      splashDamageRadius: 10
+    }
+  }
+},{
+  name: conquest-sidegun
+  top: true
+  rotate: false
+  x: 31.125
+  y: -3.25
+  inaccuracy: 10
+  reload: 480
+  shootSound: md3-minigun-light-hit
+  ejectEffect: casing4
+  recoil: 5
+  shake: 2
+  shootCone: 22
+  layerOffset: -0.01
+  alternate: false
+  chargeSound: md3-conquest-charge
+  soundPitchMin: 0.9
+  soundPitchMax: 1.1
+  shootY: 14
+  shoot: {
+    firstShotDelay: 180
+    shotDelay: 1
+    shots: 240
+  }
+  bullet: {
+    damage: 30
+    speed: 13
+    width: 14
+    height: 33
+    lifetime: 11
+    shootEffect: shootBig
+    fragVelocityMin: 0.4
+    hitEffect: blastExplosion
+    splashDamage: 10
+    splashDamageRadius: 18
+    despawnSound: explosion
+    pierceArmor: true
+    incendAmount: 1
+    incendSpread: 12
+    incendChance: 0.8
+    frontColor: f8ad42
+    backColor: f68021
+  }
+}]

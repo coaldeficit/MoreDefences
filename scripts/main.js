@@ -78,6 +78,9 @@ require("md3/units/naval/mycena/agaricus")
 require("md3/units/naval/mycena/macrocybe")
 require("md3/units/naval/mycena/armillaria")
 
+// t6
+require("md3/units/t6/conquest")
+
 // bosses
 require("md3/units/bosses/araneamento")
 require("md3/units/bosses/havoc")
