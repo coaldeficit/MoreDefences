@@ -79,7 +79,8 @@ require("md3/units/naval/mycena/macrocybe")
 require("md3/units/naval/mycena/armillaria")
 
 // t6
-require("md3/units/t6/conquest")
+require("md3/units/t6/conquest") // dagger
+require("md3/units/t6/hexadecachoron") // mono
 
 // bosses
 require("md3/units/bosses/araneamento")

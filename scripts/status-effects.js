@@ -224,6 +224,16 @@ StatusEffects.wet.affinity(rustingEffect, ((unit, result, time) => {
   result.set(rustingEffect, Math.min(time + result.time, 100))
 }));
 
+let fortifiedEffect = extend(StatusEffect, "fortified-status", {
+    isHidden(){
+      return false
+    },
+    healthMultiplier: 1.11,
+    localizedName: 'Fortified',
+    effect: vfx.tempbuffstatus,
+    color: Color.valueOf("#84c98e")
+});
+
 module.exports = {
     //liquidHydrogenEffect: liquidHydrogenEffect,
     //radiationEffect: radiationEffect,
@@ -232,4 +242,5 @@ module.exports = {
     delayedEffect: delayedEffect,
     brominatedEffect: brominatedEffect,
     rustingEffect: rustingEffect,
+    fortifiedEffect: fortifiedEffect,
 };

@@ -1,0 +1,35 @@
+name: Hexadecachoron
+flying: true
+description: "Projects a huge shield to defend allies while applying a long lasting health boost.\nCapable of carrying huge payloads and large quantities of items."
+speed: 0.7
+drag: 0.018
+accel: 0.04
+hitSize: 80
+flying: true
+health: 60000
+armor: 40
+rotateSpeed: 0.7
+engineSize: 0
+targetAir: false
+faceTarget: false
+itemCapacity: 220
+payloadCapacity: 4096
+lowAltitude: true
+buildSpeed: 1.5
+buildBeamOffset: 40
+engines: [{
+  x: 0
+  y: -56
+  radius: 8
+  rotation: -90
+}{
+  x: -32
+  y: -36
+  radius: 6
+  rotation: -135
+}{
+  x: 32
+  y: -36
+  radius: 6
+  rotation: -45
+}]
