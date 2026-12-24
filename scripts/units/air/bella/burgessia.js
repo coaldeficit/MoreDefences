@@ -12,6 +12,9 @@ const BellaT2 = extend(UnitType, "burgessia-ship", {
 });
 BellaT2.constructor = () => extend(UnitEntity, {});
 dmgroups.addToGroups(mygroups,BellaT2)
+
+BellaT2.immunities.add(StatusEffects.burning);
+
 const shootsound = Vars.tree.loadSound("bella-spear")
 const pileBunker = extend(Weapon, {
   name: "md3-burgessia-pile",

@@ -38,6 +38,15 @@ plans: [
       bulletum/10
       bromine/15
     ]
+  },
+  {
+    unit: pici-boat
+    time: 1200
+    requirements: [
+      cobalt/10
+      cinnabar-item/10
+      bromine/20
+    ]
   }
 ]
 requirements: [

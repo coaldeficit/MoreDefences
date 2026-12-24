@@ -378,6 +378,15 @@ const rustingstatus = new Effect(60, e => {
   Draw.color(Color.valueOf("#de7e6f"))
   Fill.tri(e.x+Math.cos(e.id)*e.fout()*3,e.y+Math.sin(e.id)*e.fout()*3,e.x+Math.cos(e.id+(2*Math.PI/3))*e.fout()*3,e.y+Math.sin(e.id+(2*Math.PI/3))*e.fout()*3,e.x+Math.cos(e.id+(4*Math.PI/3))*e.fout()*3,e.y+Math.sin(e.id+(4*Math.PI/3))*e.fout()*3)
 });
+const piciFlames = new Effect(32, 80, e => {
+  Draw.color(Pal.lightFlame, Pal.darkFlame, Color.gray, e.fin());
+  
+  for (let i=0;i<6;i++) {
+    Angles.randLenVectors(e.id, 12, e.finpow() * 60, i*60, 10, (x, y) => {
+      Fill.circle(e.x + x, e.y + y, e.fout() * 1.5 + 0.65);
+    });
+  }
+});
 
 module.exports = {
     lh2status: lh2status,
@@ -420,4 +429,5 @@ module.exports = {
     burgessiaBlast: burgessiaBlast,
     burgessiaFlame: burgessiaFlame,
     rustingstatus: rustingstatus,
+    piciFlames: piciFlames,
 };

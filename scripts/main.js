@@ -101,12 +101,13 @@ require("md3/units/ground/donjon/klotzi")
 require("md3/units/air/bella/bella")
 require("md3/units/air/bella/burgessia")
 
+// pici line
+require("md3/units/naval/pici/pici")
+
 // misc
 require("md3/units/air/drones")
 require("md3/units/air/core-units")
 
+
 // this needs to load after everything else
 require('md3/vanilla-changes');
-
-// experimental
-// require("md3/experimental/experimental")
