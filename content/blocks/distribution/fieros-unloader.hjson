@@ -2,6 +2,8 @@ name: Extraction Channel
 description: Unloads items from the block directly behind it into the block directly in front of it.
 size: 3
 health: 200
+speed: 8
+squareSprite: false
 requirements: [
   cobalt/400
   bulletum/300
