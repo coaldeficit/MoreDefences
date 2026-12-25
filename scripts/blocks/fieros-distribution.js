@@ -20,23 +20,18 @@ let buffer = extend(StorageBlock, "fieros-container", {
   update: true,
   unloadable: false,
   coreMerge: false,
+  outputsItems() {
+    return true
+  }
 });
 let bufferBuildType = (blockToAssign) => (() => extend(StorageBlock.StorageBuild, blockToAssign, {
   update(){
     this.super$update();
     this.dump()
-  },
-  outputsItems() {
-    return true
   }
 }));
 buffer.buildType = bufferBuildType(buffer)
-let armoredBuffer = extend(StorageBlock, "fieros-armored-container", {
-  load(){
-    this.super$load()
-    this.iconRegion = Core.atlas.find(this.name + "-icon");
-  }
-});
+let armoredBuffer = extend(StorageBlock, "fieros-armored-container", {});
 let unloader = extend(DirectionalUnloader, "fieros-unloader", {});
 
 // fluid
