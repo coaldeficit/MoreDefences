@@ -3,6 +3,7 @@ description: Stores a huge amount of items, and transfers them to available bloc
 size: 2
 health: 50
 itemCapacity: 400
+hasItems: true
 requirements: [
   cobalt/150
   mercomide/25

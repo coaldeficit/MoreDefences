@@ -4,6 +4,7 @@ size: 2
 health: 250
 itemCapacity: 100
 coreMerge: false
+hasItems: true
 requirements: [
   cobalt/50
   mercomide/50

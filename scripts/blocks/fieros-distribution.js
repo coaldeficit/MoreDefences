@@ -25,6 +25,9 @@ let bufferBuildType = (blockToAssign) => (() => extend(StorageBlock.StorageBuild
   update(){
     this.super$update();
     this.dump()
+  },
+  outputsItems() {
+    return true
   }
 }));
 buffer.buildType = bufferBuildType(buffer)
