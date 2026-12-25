@@ -1,5 +1,5 @@
 name: Buffer
-description: Stores a huge amount of items, and transfers them to available blocks. Not unloadable.
+description: "Stores a huge amount of items, and transfers them to available blocks. Not unloadable.\n\n[red]Outputs to all 8 tiles adjacent to it, including any other Buffers placed adjacent that could be inputting to it.[]"
 size: 2
 health: 50
 itemCapacity: 400
