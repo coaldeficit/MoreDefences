@@ -3,7 +3,7 @@ description: Fires bullets that explode into flames.
 hitSize: 14
 health: 350
 speed: 1.3
-rotateSpeed: 1.2
+rotateSpeed: 2.2
 flying: false
 omniMovement: false
 waveTrailX: 5
