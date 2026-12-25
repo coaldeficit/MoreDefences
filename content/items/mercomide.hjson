@@ -1,0 +1,9 @@
+name: Mercomide
+description: A brominated Cobalt Amalgam used for construction.
+cost: 0.6
+hardness: 0
+color: 88E5BF
+research: {
+  parent: bulletum
+  planet: md3-fieros
+}

@@ -1,0 +1,19 @@
+name: Extraction Channel
+description: Unloads items from the block directly behind it into the block directly in front of it.
+size: 3
+health: 200
+requirements: [
+  cobalt/400
+  bulletum/300
+  mercomide/300
+]
+category: distribution
+research: {
+  parent: fieros-armored-container
+  planet: md3-fieros
+}
+researchCost: [
+  cobalt/1500
+  bulletum/600
+  mercomide/600
+]

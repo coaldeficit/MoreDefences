@@ -1,0 +1,52 @@
+name: Mercomide Forge
+description: A forge that alloys Cobalt with Mercury and Bromine to create Mercomide.
+health: 120
+craftTime: 60
+size: 3
+itemCapacity: 10
+hasItems: true
+hasLiquids: true
+drawer: {
+  type: DrawMulti
+  drawers: [{type:DrawDefault}, {type:DrawFlame,flameColor:88E5BF}]
+}
+attribute: heat
+baseEfficiency: 0
+minEfficiency: 1
+boostScale: 0.6666666666
+maxBoost: 3
+scaleLiquidConsumption: true
+consumes: {
+  liquid: {
+    liquid: mercury
+    amount: 0.4
+  }
+  items: {
+    items: [
+      cobalt/2
+      bromine/1
+    ]
+  }
+}
+requirements: [
+  cobalt/350
+  cinnabar-item/250
+  bulletum/200
+]
+outputItem: mercomide/2
+category: crafting
+research: {
+  parent: crude-bulletum-smelter
+  planet: md3-fieros
+  objectives: [
+    {
+      type: SectorComplete
+      preset: sulfurism
+    },
+  ]
+}
+researchCost: [
+  cobalt/500
+  cinnabar-item/420
+  bulletum/300
+]

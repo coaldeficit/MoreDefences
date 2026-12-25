@@ -1,5 +1,5 @@
 name: Crude Cinnabar Smelter
-description: A crude machine for smelting Cinnabar into Mercury. Inefficient and lacks a heat input, requiring placement on exposed heat sources.
+description: A crude machine for smelting Cinnabar into Mercury.
 health: 70
 craftTime: 60
 size: 2

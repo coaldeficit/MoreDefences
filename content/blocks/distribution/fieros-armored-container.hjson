@@ -1,0 +1,19 @@
+name: Armored Buffer
+description: Stores a medium amount of items, but does not automatically transfer them. Can be used in conjunction with an unloader and overflow to create a sorter.
+size: 2
+health: 250
+itemCapacity: 100
+coreMerge: false
+requirements: [
+  cobalt/50
+  mercomide/50
+]
+category: distribution
+research: {
+  parent: fieros-container
+  planet: md3-fieros
+}
+researchCost: [
+  cobalt/250
+  mercomide/250
+]

@@ -1,6 +1,5 @@
-type: MassDriver
 name: Launcher
-description: "Fires small amounts of items at another Launcher in range.\n\n[red]Capable of passing items from the output launcher back into the input launcher if placed incorrectly.[]"
+description: "Fires small amounts of items at another Launcher in range.\n\n[red]Outputs to all 4 tiles adjacent to it, including the input Launcher if placed adjacent.[]"
 health: 25
 size: 1
 itemCapacity: 25

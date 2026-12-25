@@ -1,0 +1,18 @@
+name: Buffer
+description: Stores a huge amount of items, and transfers them to available blocks. Not unloadable.
+size: 2
+health: 50
+itemCapacity: 400
+requirements: [
+  cobalt/150
+  mercomide/25
+]
+category: distribution
+research: {
+  parent: cargo-launcher
+  planet: md3-fieros
+}
+researchCost: [
+  cobalt/420
+  mercomide/100
+]

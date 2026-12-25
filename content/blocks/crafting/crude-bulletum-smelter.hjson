@@ -1,5 +1,5 @@
 name: Crude Bulletum Smelter
-description: A crude machine for smelting Cinnabar and Lithium. Inefficient and lacks a heat input, requiring placement on exposed heat sources.
+description: A crude machine for smelting Cobalt and Lithium into Bulletum.
 health: 70
 craftTime: 60
 size: 2

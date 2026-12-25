@@ -1,4 +1,3 @@
-type: OverflowGate
 name: Overflow Channel
 description: Outputs items to the left and right of itself when the front is full.
 health: 25

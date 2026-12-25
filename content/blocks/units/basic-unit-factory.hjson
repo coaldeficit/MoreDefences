@@ -43,9 +43,8 @@ plans: [
     unit: pici-boat
     time: 1200
     requirements: [
-      cobalt/10
+      mercomide/20
       cinnabar-item/10
-      bromine/20
     ]
   }
 ]

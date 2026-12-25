@@ -1,4 +1,3 @@
-type: LiquidBridge
 name: Aqueduct Bridge
 description: "Transports liquids over terrain or buildings.\nOutputs to 3 sides at the end."
 health: 25

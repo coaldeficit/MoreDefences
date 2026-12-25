@@ -1,0 +1,20 @@
+name: Liquid Reservoir
+description: Highly armored massive liquid storage tank.
+health: 7680
+size: 4
+liquidCapacity: 7200
+category: liquid
+requirements: [
+  cinnabar-item/1000
+  bulletum/300
+  mercomide/300
+]
+research: {
+  parent: cinnabar-aqueduct
+  planet: md3-fieros
+}
+researchCost: [
+  cinnabar-item/3000
+  bulletum/600
+  mercomide/600
+]

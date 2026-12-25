@@ -1,7 +1,6 @@
 require("md3/libs/rng")
 require("md3/settings")
 
-//require("md3/campaign-warning")
 require("md3/autoupdate")
 require("md3/libs/shaders")
 
@@ -12,23 +11,16 @@ require("md3/units/damagegroups")
 require("md3/status-effects")
 // require("md3/liquids")
 require("md3/blocks/environment")
-
-require('md3/blocks/cores');
-require('md3/blocks/distribution');
-// require("md3/blocks/vanadium-extractor")
-// require("md3/blocks/vanadium-megaextractor")
-require("md3/blocks/aerial-drill")
-// require("md3/units/air/drones")
-// require("md3/units/air/core-units")
-// require("md3/blocks/zincite-extractor")
-// require("md3/blocks/titaniumseperator")
 require("md3/units/refreshconstruct")
-// require('md3/blocks/purifier');
-// require('md3/blocks/sterilizer');
-// require('md3/blocks/cobalt-twister');
-// require('md3/blocks/ionizer');
-// require('md3/overtower');
-// require('md3/blocks/recoverer');
+
+// BLOCKS
+// misc
+require('md3/blocks/cores');
+require('md3/blocks/subturrets');
+require('md3/blocks/ruvisum-processor');
+
+// serpulo
+require("md3/blocks/aerial-drill")
 require('md3/blocks/frozen-wall');
 require('md3/blocks/puncture');
 require('md3/blocks/shieldlayer');
@@ -38,21 +30,23 @@ require('md3/blocks/juan');
 require('md3/blocks/mica');
 require('md3/blocks/fusillade');
 require('md3/blocks/chytrid');
-require('md3/blocks/instant');
-require('md3/blocks/delay');
-require('md3/blocks/subturrets');
 require('md3/blocks/spore-clumps');
-require('md3/blocks/ruvisum-processor');
 require('md3/blocks/holowall');
 require('md3/blocks/thermal-turbine');
+
+// erekir
+require('md3/blocks/instant');
+require('md3/blocks/delay');
+
+// fieros
 require('md3/blocks/pelt');
 require('md3/blocks/bolt');
 require('md3/blocks/gauge');
-require('md3/blocks/cinnabar-aqueduct');
+require('md3/blocks/fieros-distribution');
 require('md3/blocks/fieros-production');
 require('md3/blocks/fieros-payload');
 
-// unit stuff
+// UNITS
 // serpulo
 // ground
 // shotgunner line
@@ -97,10 +91,12 @@ require("md3/units/ground/jeri/jerald")
 require("md3/units/ground/donjon/donjon")
 require("md3/units/ground/donjon/klotzi")
 
+// air
 // bella line
 require("md3/units/air/bella/bella")
 require("md3/units/air/bella/burgessia")
 
+// naval
 // pici line
 require("md3/units/naval/pici/pici")
 
