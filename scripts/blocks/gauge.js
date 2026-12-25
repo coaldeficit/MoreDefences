@@ -60,7 +60,7 @@ let mercomideBullet = extend(BasicBulletType, {
   trailWidth: 1.5,
   trailLength: 12,
   trailChance: 0,
-  reloadMultiplier: 0.5,
+  reloadMultiplier: 0.75,
   hitEntity(b, entity, health) {
     let mult = 1
     if (entity instanceof Unit) {
