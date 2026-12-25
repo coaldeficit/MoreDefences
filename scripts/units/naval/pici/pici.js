@@ -27,7 +27,7 @@ const gun = extend(Weapon, {
   rotateSpeed: 7,
   bullet: extend(BasicBulletType, {
     speed: 6,
-    damage: 30,
+    damage: 13,
     lifetime: 40,
     width: 3.5,
     height: 4.5,
@@ -46,7 +46,7 @@ const gun = extend(Weapon, {
     rangeOverride: 130,
 	fragBullet: extend(BulletType, {
       speed: 4.2,
-      damage: 12,
+      damage: 6,
       hitSize: 7,
       lifetime: 10,
       pierce: true,

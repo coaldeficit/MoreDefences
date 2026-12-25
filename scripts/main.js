@@ -42,6 +42,7 @@ require('md3/blocks/delay');
 require('md3/blocks/pelt');
 require('md3/blocks/bolt');
 require('md3/blocks/gauge');
+require('md3/blocks/octave');
 require('md3/blocks/fieros-distribution');
 require('md3/blocks/fieros-production');
 require('md3/blocks/fieros-payload');

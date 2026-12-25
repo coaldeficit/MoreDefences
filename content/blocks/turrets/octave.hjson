@@ -1,0 +1,63 @@
+name: Octave
+description: Fires pairs of multiple speed bullets at enemies.
+health: 250
+size: 3
+reload: 15
+range: 175
+inaccuracy: 5
+rotateSpeed: 3
+shootSound: shootCyclone
+squareSprite: false
+shoot: {
+  type: ShootMulti
+  source: {
+    type: ShootAlternate
+    spread: 11
+  }
+  shots: 2
+  dest: [{
+    type: ShootPattern
+  }]
+}
+maxAmmo: 30
+ammoPerShot: 1
+recoils: 2
+drawer: {
+  type: DrawTurret
+  basePrefix: md3-fieros-
+  parts: [
+    {
+      type: RegionPart
+      suffix: -gun-l
+      recoilIndex: 1
+      y: 7
+      x: 5.25
+      progress: recoil
+      moveY: -1.75
+    }
+    {
+      type: RegionPart
+      suffix: -gun-r
+      recoilIndex: 0
+      y: 7
+      x: -5.25
+      progress: recoil
+      moveY: -1.75
+    }
+  ]
+}
+requirements: [
+  cobalt/200
+  cinnabar-item/200
+  bulletum/110
+]
+category: turret
+research: {
+  parent: gauge
+  planet: md3-fieros
+}
+researchCost: [
+  cobalt/500
+  cinnabar-item/500
+  bulletum/250
+]
