@@ -2,12 +2,12 @@ const dmgroups = require("md3/units/damagegroups")
 const mditems = require("md3/items")
 const vfx = require("md3/libs/vfx")
 const mygroups = [
-  'ironclad','unplated','battleship','attractor'
+  'ironclad','unplated','battleship','attractor','ganglion'
 ]
 let bolt = extend(ItemTurret, "bolt", {
   setStats() {
 	this.super$setStats()
-	this.stats.add(dmgroups.groupStatUnit, StatValues.string(dmgroups.generateGroupStatTurret(mygroups,[1.5,0.5,1,0.25]),{}))
+	this.stats.add(dmgroups.groupStatUnit, StatValues.string(dmgroups.generateGroupStatTurret(mygroups,[1.5,0.5,1,0.25,0]),{}))
   }
 });
 let lithiumBullet = extend(PointBulletType, {
@@ -23,6 +23,7 @@ let lithiumBullet = extend(PointBulletType, {
       if (dmgroups.isInGroup('unplated',entity.type)) mult = 0.5
       if (dmgroups.isInGroup('battleship',entity.type)) mult = 1
       if (dmgroups.isInGroup('attractor',entity.type)) mult = 0.25
+      if (dmgroups.isInGroup('ganglion',entity.type)) mult = 0
       if (mult != 1) {
         b.damage *= mult
         if (mult > 1) b.data = "crit"
@@ -49,6 +50,7 @@ let bulletumBullet = extend(PointBulletType, {
       if (dmgroups.isInGroup('unplated',entity.type)) mult = 0.5
       if (dmgroups.isInGroup('battleship',entity.type)) mult = 1
       if (dmgroups.isInGroup('attractor',entity.type)) mult = 0.25
+      if (dmgroups.isInGroup('ganglion',entity.type)) mult = 0
       if (mult != 1) {
         b.damage *= mult
         if (mult > 1) b.data = "crit"
@@ -65,4 +67,9 @@ bolt.ammo(
   mditems.lithium, lithiumBullet,
   mditems.bulletum, bulletumBullet,
 );
-bolt.unitSort = (u,x,y)=>{return Mathf.dst2(u.x, u.y, x, y)/(dmgroups.isInGroup('ironclad',u.type)&&!dmgroups.isInGroup('unplated',u.type)&&!dmgroups.isInGroup('battleship',u.type)&&!dmgroups.isInGroup('attractor',u.type)?4:1)}
+bolt.unitSort = (u,x,y)=>{return Mathf.dst2(u.x, u.y, x, y)/(dmgroups.isInGroup('ironclad',u.type)&&!dmgroups.isInGroup('unplated',u.type)&&!dmgroups.isInGroup('battleship',u.type)&&!dmgroups.isInGroup('attractor',u.type)&&!dmgroups.isInGroup('ganglion',u.type)?4:1)}
+bolt.unitFilter = {
+  get(u) {
+    return !dmgroups.isInGroup('ganglion',u.type)
+  }
+}
