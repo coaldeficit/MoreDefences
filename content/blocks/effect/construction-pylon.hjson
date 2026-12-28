@@ -7,14 +7,7 @@ range: 144
 buildSpeed: 0.5
 consumes: {
   power: 2
-  liquids: [
-    {
-      liquid: cryofluid
-      amount: 0.4
-    }
-  ]
 }
-hasLiquids: true
 requirements: [
   copper/150
   lead/90
