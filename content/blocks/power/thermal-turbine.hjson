@@ -23,7 +23,7 @@ drawer: {
 consumes: {
   liquid: {
     liquid: water
-    amount: 0.2
+    amount: 0.6
   }
 }
 requirements: [
